@@ -1,6 +1,7 @@
 ---
 title: 给 Hexo 博客写一个网页后台：GitHub Contents API 实战
 date: 2026-12-18 01:25:00
+updated: 2026-12-18 01:25:00
 tags:
   - Hexo
   - GitHub
