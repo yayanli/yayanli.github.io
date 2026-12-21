@@ -26,7 +26,7 @@ git push
 
 静态博客没有服务器，GitHub Pages 也只能托管静态文件，看起来做不了“后台”。但换个角度想：文章本来就是 Markdown 文件，存在 GitHub 仓库里；只要有一个页面能调用 GitHub API 修改这些文件，再让 Actions 自动构建，这不就是一个后台吗？
 
-于是有了现在的 `https://yayanli.github.io/admin/`。
+于是有了现在的 `https://liyayan.me/admin/`。
 
 ## 为什么不用现成的 CMS
 
