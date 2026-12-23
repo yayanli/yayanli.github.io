@@ -13,16 +13,16 @@ nav:
   # Navigation bar logo image
   logo:
   display_title: true
-  display_post_title: true
+  display_post_title: false
   # Whether to fix navigation bar
-  fixed: false
+  fixed: true
 
 menu:
-  首页: / || fas fa-home
-  归档: /archives/ || fas fa-archive
-  标签: /tags/ || fas fa-tags
-  分类: /categories/ || fas fa-folder-open
-  关于: /about/ || fas fa-user
+  首页: /
+  归档: /archives/
+  标签: /tags/
+  分类: /categories/
+  关于: /about/
 
 # --------------------------------------
 # Code Blocks Settings
@@ -64,10 +64,11 @@ avatar:
 disable_top_img: false
 
 # If the banner of page not setting, it will show the default_top_img
-default_top_img: /img/banner.jpg
+# Leave it empty: the Apple-style gradient background is provided by css/apple.css
+default_top_img:
 
 # The banner image of index page
-index_img: /img/banner.jpg
+index_img:
 
 # The banner image of archive page
 archive_img:
@@ -98,7 +99,7 @@ background:
 
 cover:
   # Disable the cover or not
-  index_enable: true
+  index_enable: false
   aside_enable: true
   archives_enable: true
   # When cover is not set, the default cover is displayed
@@ -125,17 +126,17 @@ post_meta:
     date_format: date
     categories: true
     tags: false
-    label: true
+    label: false
   post:
     # Choose: left / center
     position: left
     # Choose: created / updated / both
-    date_type: both
+    date_type: created
     # Choose: date / relative
     date_format: date
     categories: true
     tags: true
-    label: true
+    label: false
 
 # --------------------------------------
 # Index page settings
@@ -150,9 +151,9 @@ index_top_img_height:
 
 # The subtitle on homepage
 subtitle:
-  enable: false
+  enable: true
   # Typewriter Effect
-  effect: true
+  effect: false
   # Customize typed.js
   # https://github.com/mattboldt/typed.js/#customization
   typed_option:
@@ -165,7 +166,7 @@ subtitle:
   # 3 - jinrishici.com
   source: false
   # If you close the typewriter effect, the subtitle will only show the first line of sub
-  sub:
+  sub: 记录 · 思考 · 成长
 
 # Article layout on the homepage
 # 1: Cover on the left, info on the right
@@ -194,7 +195,7 @@ index_post_content:
 toc:
   post: true
   page: false
-  number: true
+  number: false
   expand: false
   # Only for post
   style_simple: false
@@ -289,11 +290,11 @@ aside:
     button:
       enable: true
       icon: fab fa-github
-      text: Follow Me
+      text: GitHub
       link: https://github.com/yayanli
   card_announcement:
     enable: true
-    content: 欢迎来到我的博客 👋 这里记录学习笔记、项目复盘和踩坑经验。
+    content: 记录学习笔记、项目复盘与踩坑经验。
   card_recent_post:
     enable: true
     # If set 0 will show all
@@ -388,7 +389,7 @@ darkmode:
   # autoChangeMode: 1  Following System Settings, if the system doesn't support dark mode, it will switch dark mode between 6 pm to 6 am
   # autoChangeMode: 2  Switch dark mode between 6 pm to 6 am
   # autoChangeMode: false
-  autoChangeMode: false
+  autoChangeMode: 1
   # Set the light mode time. The value is between 0 and 24. If not set, the default value is 6 and 18
   start:
   end:
@@ -781,21 +782,21 @@ site_verification:
 
 theme_color:
   enable: true
-  main: "#6366F1"
-  paginator: "#8B5CF6"
-  button_hover: "#F59E0B"
-  text_selection: "#A5B4FC"
-  link_color: "#6366F1"
-  meta_color: "#6B7280"
-  hr_color: "#C7D2FE"
-  code_foreground: "#DB2777"
-  code_background: "rgba(99, 102, 241, .08)"
-  toc_color: "#6366F1"
-  blockquote_padding_color: "#6366F1"
-  blockquote_background_color: "#6366F1"
-  scrollbar_color: "#6366F1"
-  meta_theme_color_light: "ffffff"
-  meta_theme_color_dark: "#0d0d0d"
+  main: "#0071E3"
+  paginator: "#0071E3"
+  button_hover: "#0077ED"
+  text_selection: "#B3D7FF"
+  link_color: "#0066CC"
+  meta_color: "#6E6E73"
+  hr_color: "rgba(0, 0, 0, .1)"
+  code_foreground: "#1D1D1F"
+  code_background: "rgba(0, 0, 0, .05)"
+  toc_color: "#0071E3"
+  blockquote_padding_color: "#0071E3"
+  blockquote_background_color: "#F5F5F7"
+  scrollbar_color: "#0071E3"
+  meta_theme_color_light: "#ffffff"
+  meta_theme_color_dark: "#000000"
 
 # The user interface setting of category and tag page
 # Choose: index - same as Homepage UI / default - same as archives UI
@@ -811,8 +812,8 @@ text_align_justify: false
 
 # Add a mask to the header and footer
 mask:
-  header: true
-  footer: true
+  header: false
+  footer: false
 
 # Loading Animation
 preloader:
@@ -845,17 +846,17 @@ beautify:
 font:
   global_font_size:
   code_font_size:
-  font_family:
-  code_font_family:
+  font_family: "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'SF Pro Display', 'Segoe UI', 'Helvetica Neue', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif"
+  code_font_family: "'SF Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace"
 
 # Font settings for the site title and site subtitle
 blog_title_font:
   font_link:
-  font_family:
+  font_family: "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', sans-serif"
 
 # The setting of divider icon
 hr_icon:
-  enable: true
+  enable: false
   # The unicode value of Font Awesome icon, such as '\3423'
   icon:
   icon_top:
@@ -1076,9 +1077,9 @@ css_prefix: true
 # Insert the code to head (before '</head>' tag) and the bottom (before '</body>' tag)
 inject:
   head:
-    # - <link rel="stylesheet" href="/xxx.css">
+    - <link rel="stylesheet" href="/css/apple.css?v=1">
   bottom:
-    # - <script src="xxxx"></script>
+    - <script src="/js/apple.js?v=1" defer></script>
 
 # CDN Settings
 # Don't modify the following settings unless you know how they work
