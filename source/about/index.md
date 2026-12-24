@@ -21,5 +21,6 @@ date: 2026-12-17 22:51:30
 
 - GitHub：[yayanli](https://github.com/yayanli)
 - X：[@xyayanli](https://x.com/xyayanli)
+- Instagram：[@syayanli](https://www.instagram.com/syayanli/)
 
 > 如果你也在搭建自己的博客，欢迎交流。
