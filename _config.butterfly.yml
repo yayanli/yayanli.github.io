@@ -48,6 +48,7 @@ code_blocks:
 #   icon: link || the description || color
 social:
   fab fa-github: https://github.com/yayanli || GitHub || '#24292e'
+  fab fa-x-twitter: https://x.com/xyayanli || X || '#000000'
   # fas fa-envelope: mailto:xxxxxx@gmail.com || Email || '#4a7dbe'
 
 # --------------------------------------
@@ -288,7 +289,7 @@ aside:
     enable: true
     description: 保持好奇，持续学习。
     button:
-      enable: true
+      enable: false
       icon: fab fa-github
       text: GitHub
       link: https://github.com/yayanli

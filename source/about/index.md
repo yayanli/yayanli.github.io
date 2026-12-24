@@ -20,5 +20,6 @@ date: 2026-12-17 22:51:30
 ### 找到我
 
 - GitHub：[yayanli](https://github.com/yayanli)
+- X：[@xyayanli](https://x.com/xyayanli)
 
 > 如果你也在搭建自己的博客，欢迎交流。

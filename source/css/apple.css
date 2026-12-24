@@ -1952,8 +1952,64 @@ hr.custom-hr:before {
   padding-left: 0 !important;
 }
 
-#aside-content .card-info-social-icons {
+/* Author card contact buttons: GitHub + X side by side */
+#aside-content .card-info .card-info-social-icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+}
+
+#aside-content .card-info .card-info-social-icons .social-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1 1 0;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 14px;
+  border-radius: 980px;
+  background: var(--apple-bg-secondary);
+  color: var(--apple-text);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.2;
+  text-decoration: none;
+  box-shadow: none;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#aside-content .card-info .card-info-social-icons .social-icon::after {
+  content: attr(title);
+}
+
+#aside-content .card-info .card-info-social-icons .social-icon i {
+  margin: 0;
+  color: inherit !important;
+  font-size: 15px;
+  transform: none !important;
+  animation: none !important;
+  transition: none;
+}
+
+/* The X logo is itself the letter X, so show the text label only */
+#aside-content .card-info .card-info-social-icons .social-icon[href*="x.com"] i {
   display: none;
+}
+
+#aside-content .card-info .card-info-social-icons .social-icon:hover {
+  background: var(--apple-bg-tertiary);
+  color: var(--apple-text);
+}
+
+#aside-content .card-info .card-info-social-icons .social-icon[href*="github.com"] {
+  background: var(--apple-blue);
+  color: #ffffff;
+}
+
+#aside-content .card-info .card-info-social-icons .social-icon[href*="github.com"]:hover {
+  background: var(--apple-blue-hover);
+  color: #ffffff;
 }
 
 /* Widget headings */
